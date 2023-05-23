@@ -20,6 +20,13 @@ To connect these sensor modules, navigate to [sensor-climate-control/scc-sensor]
 
 Navigate to [releases](https://github.com/sensor-climate-control/scc-sensor/releases) on the right and open assets then download the corresponding file to your OS
 
+-if your OS is not listed simply clone the repository and run the following commands in the Sensor_Configuer directory
+
+```sh
+npm install
+npm run start
+```
+
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/navReleases.png)
 
 Once you have downloaded the file run it and you will be prompted with this login page where you can use the same account credentials to login
