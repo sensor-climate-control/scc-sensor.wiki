@@ -80,7 +80,7 @@ TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NDQwOTg5MjBiZGIzYjYwYjdkZ
 ```
 
 ### Where to get the above-mentioned token
-- You can manage your tokens in the Account Infomation section of the web app seen below
+- You can manage your tokens in the Account Infomation section of the [web app](https://osuscc.azurewebsites.net/) seen below
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/accountInformation.png)
 
