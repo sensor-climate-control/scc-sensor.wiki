@@ -74,6 +74,4 @@ You can then assign a window to the sensor, along with a cardinal direction whic
 This will influence the recommendations that can be seen on the dashboard
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/recommendation.png)
-
-
-
+ 
