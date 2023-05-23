@@ -1,4 +1,4 @@
-Navigate to the app and create an account
+Navigate to the [web app](https://osuscc.azurewebsites.net/) and create an account
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createAccount.png)
 
