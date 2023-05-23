@@ -6,11 +6,11 @@ Once you have successfully created an account please login
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createdLogin.png)
 
-Navigate to sensor-climate-control/scc-sensor
+Navigate to [sensor-climate-control/scc-sensor](https://github.com/sensor-climate-control/scc-sensor)
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/NavToSccSensor.png)
 
-Navigate to releases on the right and open assets then download the corresponding file to your OS
+Navigate to [releases](https://github.com/sensor-climate-control/scc-sensor/releases) on the right and open assets then download the corresponding file to your OS
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/navReleases.png)
 
@@ -48,7 +48,7 @@ Once you have run the script it will prompt you to input the port in which the A
 
 Now your sensor module is uploading data to either the server directly or to your docker container 
 
-You can check on the frontend and you will see you have a new sensor in your dashboard
+You can check on the [web app](https://osuscc.azurewebsites.net/) and you will see you have a new sensor in your dashboard
 
 
 You can then assign a window to the sensor, along with a cardinal direction which allows the app to recommend whether to open or close specific windows
