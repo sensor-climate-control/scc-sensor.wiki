@@ -1,3 +1,4 @@
+###Creating an Account
 Navigate to the [web app](https://osuscc.azurewebsites.net/) and create an account
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createAccount.png)
@@ -6,6 +7,7 @@ Once you have successfully created an account please login
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createdLogin.png)
 
+##Creating a Home
 Then you can create a home
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createAHome.png)
@@ -14,6 +16,7 @@ You will then be presented with a dashboard waiting to be populated with sensors
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/dashboardBefore.png)
 
+###Sensor Module Configuration
 To connect these sensor modules, navigate to [sensor-climate-control/scc-sensor](https://github.com/sensor-climate-control/scc-sensor)
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/NavToSccSensor.png)
@@ -63,6 +66,7 @@ Once you have run the script it will prompt you to input the port in which the A
 
 Now your sensor module is uploading data to either the server directly or to your docker container 
 
+###Viewing Your Sensor Data
 You can check on the [web app](https://osuscc.azurewebsites.net/) and you will see you have a new sensor in your dashboard
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/dashboardAfter.png)
