@@ -1,1 +1,1 @@
-Test Footer
+<img src="./wikiImages/loginPage">
