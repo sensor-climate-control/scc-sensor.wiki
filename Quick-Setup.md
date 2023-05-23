@@ -6,7 +6,15 @@ Once you have successfully created an account please login
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createdLogin.png)
 
-Navigate to [sensor-climate-control/scc-sensor](https://github.com/sensor-climate-control/scc-sensor)
+Then you can create a home
+
+![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/createAHome.png)
+
+You will then be presented with a dashboard waiting to be populated with sensors 
+
+![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/dashboardBefore.png)
+
+To connect these sensor modules, navigate to [sensor-climate-control/scc-sensor](https://github.com/sensor-climate-control/scc-sensor)
 
 ![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/NavToSccSensor.png)
 
@@ -50,8 +58,15 @@ Now your sensor module is uploading data to either the server directly or to you
 
 You can check on the [web app](https://osuscc.azurewebsites.net/) and you will see you have a new sensor in your dashboard
 
+![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/dashboardAfter.png)
 
 You can then assign a window to the sensor, along with a cardinal direction which allows the app to recommend whether to open or close specific windows
+
+![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/windowSection.png)
+
+This will influence the recommendations that can be seen on the dashboard
+
+![](https://github.com/sensor-climate-control/scc-sensor/blob/main/wikiImages/recommendation.png)
 
 
 
