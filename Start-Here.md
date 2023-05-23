@@ -1,1 +1,1 @@
-<img src="./wikiImages/loginPage">
+<img src="./wikiImages/loginPage.png">
